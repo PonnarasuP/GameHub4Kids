@@ -1,0 +1,5 @@
+{
+  "name": "GameHub Portal",
+  "description": "A gaming portal that allows users to discover games and integrate third-party game plugins.",
+  "requestFramePermissions": []
+}
